@@ -1,0 +1,16 @@
+# 大数据文件不上传
+data/online_retail_II.csv
+
+# 中间产物，可重新生成
+outputs/cleaned_data.csv
+outputs/returns_data.csv
+outputs/rfm_segments.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+Thumbs.db
